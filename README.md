@@ -2,7 +2,7 @@
 
 Port komunitas edisi Java ME untuk Android dengan tampilan layar penuh, kontrol sentuh, dan menu cheat.
 
-**[Unduh DriverLAUndercover-v1.0.0.apk](DriverLAUndercover-v1.0.0.apk)** · Android 5.0 ke atas
+**[Unduh DriverLAUndercover-v1.0.0.apk](../../releases)** · Android 5.0 ke atas
 
 Driver L.A. Undercover (Gameloft) — game balap/misi berkendara Java ME yang diport native ke Android. Bytecode asli game dijalankan di atas runtime J2ME kustom, bukan emulator dan bukan remake.
 
